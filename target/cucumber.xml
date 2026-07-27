@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.223" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-07-24T06:45:21.910456900Z">
+<testcase classname="OMR Branch Hotel Application" name="Verify login with invalid credentials - #1.1" time="0.028">
+<failure/>
+<system-out><![CDATA[
+Given User is on the OMR Branch hotel page..................................passed
+When User enters "greenstechchennaiomr@gmail.com" and "Hello@345678"........passed
+Then User should verify error message after login "Invalid Login details or Your Password might have expired.".undefined
+]]></system-out>
+</testcase>
+</testsuite>
